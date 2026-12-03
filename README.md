@@ -41,7 +41,7 @@ print("Original Message:", message)
 print("Hash Value:", hash_object.hexdigest())
 ```
 
-Output :
+## Output :
 
 Output Bit : SHA512
 <img width="1917" height="123" alt="image" src="https://github.com/user-attachments/assets/f45b073f-7b55-4c83-96e9-30c3cc015d5a" />
@@ -49,5 +49,5 @@ Output Bit : SHA512
 Output Bit : SHA256
 <img width="1917" height="127" alt="image" src="https://github.com/user-attachments/assets/0d222126-d7cd-4854-9a39-c72f7227e135" />
 
-Result:
+## Result:
 The program is executed successfully.
